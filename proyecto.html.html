@@ -1,0 +1,375 @@
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Proyecto Productivo</title>
+
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+
+<style>
+*{
+  box-sizing:border-box;
+  margin:0;
+  padding:0;
+  font-family:'Poppins',sans-serif;
+}
+
+body{
+  color:#333;
+  background: linear-gradient(-45deg,#e0f2fe,#bae6fd,#bfdbfe,#dbeafe);
+  background-size:400% 400%;
+  animation:fondo 12s ease infinite;
+}
+
+@keyframes fondo{
+  0%{background-position:0% 50%;}
+  50%{background-position:100% 50%;}
+  100%{background-position:0% 50%;}
+}
+
+/* HEADER */
+header{
+  width:100%;
+  height:250px;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+}
+
+header img{
+  width:70%;
+  height:210px;
+  border-radius:18px;
+  object-fit:cover;
+  box-shadow:0 10px 25px rgba(0,0,0,.2);
+  transition: transform 0.3s;
+}
+header img:hover{
+  transform: scale(1.03);
+}
+
+/* BANNER */
+.banner{
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  width:100%;
+  height:250px; /* misma altura que el encabezado */
+  margin:20px auto;
+}
+
+.banner video{
+  width:70%; /* mismo ancho que la imagen del encabezado */
+  height:210px; /* misma altura que la imagen del encabezado */
+  border-radius:18px;
+  object-fit:contain; /* muestra todo el video completo */
+  box-shadow:0 10px 25px rgba(0,0,0,.3);
+  transition: transform 0.3s;
+}
+
+.banner video:hover{
+  transform: scale(1.03);
+}
+
+/* Hacer banner y encabezado responsive */
+@media (max-width: 900px){
+  header img, .banner video{
+    width:90%;
+    height:auto;
+  }
+}
+
+@media (max-width: 500px){
+  header img, .banner video{
+    width:100%;
+    height:auto;
+  }
+}
+
+/* MENU */
+.menu-bar{
+  background: rgba(30,64,175,0.95);
+  padding:15px;
+  display:flex;
+  justify-content:center;
+  gap:20px;
+  margin:20px auto;
+  border-radius:15px;
+  width:fit-content;
+  box-shadow:0 8px 20px rgba(0,0,0,.15);
+}
+
+.dropdown{position:relative;}
+
+.dropdown button{
+  background:rgba(255,255,255,0.2);
+  border:none;
+  padding:12px 22px;
+  color:#fff;
+  font-weight:600;
+  border-radius:10px;
+  cursor:pointer;
+  transition: all 0.3s;
+}
+.dropdown button:hover{
+  background:rgba(255,255,255,0.35);
+  transform: translateY(-2px);
+}
+
+.dropdown-content{
+  display:none;
+  position:absolute;
+  top:100%;
+  left:0;
+  background:#fff;
+  border-radius:12px;
+  box-shadow:0 10px 25px rgba(0,0,0,.15);
+  min-width:240px;
+  z-index:10;
+}
+
+.dropdown-content a{
+  display:block;
+  padding:12px 18px;
+  text-decoration:none;
+  color:#333;
+  cursor:pointer;
+  transition: all 0.2s;
+}
+.dropdown-content a:hover{
+  background:#3b82f6;
+  color:#fff;
+}
+.dropdown:hover .dropdown-content{ display:block; }
+
+/* MAIN */
+main{
+  max-width:1000px;
+  margin:auto;
+  padding:40px 20px;
+  text-align:center;
+}
+
+main h1{ margin-bottom:10px; }
+main h3{ margin-bottom:20px; color:#1e40af; }
+
+.objetivo{
+  text-align:justify;
+  margin-top:15px;
+  line-height:1.8;
+  background: rgba(255,255,255,0.85);
+  padding:20px;
+  border-radius:15px;
+  box-shadow:0 10px 25px rgba(0,0,0,.1);
+}
+
+/* MATERIAL */
+.material{
+  display:none;
+  max-width:900px;
+  margin:30px auto;
+  background:#fff;
+  padding:25px;
+  border-radius:18px;
+  box-shadow:0 10px 25px rgba(0,0,0,.15);
+  text-align:center;
+  transition: all 0.3s;
+}
+
+.material img{
+  display:block;
+  margin:15px auto;
+  max-width:90%;
+  border-radius:12px;
+}
+
+/* BOTÓN CERRAR */
+.btn-cerrar{
+  margin-top:20px;
+  padding:10px 25px;
+  background:#1e40af;
+  color:#fff;
+  border:none;
+  border-radius:10px;
+  cursor:pointer;
+  font-weight:600;
+  transition: all 0.2s;
+}
+.btn-cerrar:hover{
+  background:#2563eb;
+  transform: translateY(-2px);
+}
+
+/* FOOTER */
+.footer{
+  background:#e5e7eb;
+  padding:30px 20px;
+  text-align:center;
+  border-top:3px solid #1e40af;
+}
+
+.footer div a{
+  display:inline-block;
+  margin:5px 10px;
+  text-decoration:none;
+  color:#333;
+  transition: all 0.3s;
+}
+.footer div a:hover{
+  color:#1e40af;
+  transform: translateY(-2px);
+}
+
+</style>
+</head>
+
+<body>
+
+<header>
+  <img src="encabezadodroc2.JPG" alt="Encabezado">
+</header>
+
+<div class="banner">
+  <video autoplay muted loop playsinline>
+    <source src="Banner1.mp4" type="video/mp4">
+  </video>
+</div>
+
+<main>
+  <h1>CECYTEM CONSTRUYENDO FUTUROS LIBRES Y SANOS</h1>
+  <h3>SI TE DROGAS TE DAÑAS, CUIDA TU SALUD, VALORA TU VIDA</h3>
+
+  <p><strong>Objetivo general:</strong></p>
+  <div class="objetivo">
+    <p>
+      <center><p>Objetivo general:</p></center>
+      prevenir y reducir el consumo de sustancias psicoactivas así como reforzar factores que permiten el desarrollo
+      adolescentes familias y comunidades mediante el diseño e implementación de talleres informativos y de
+      sensibilización enfocados en la prevención y atención del consumo de estas sustancias
+    </p>
+  </div>
+</main>
+
+<!-- MENU -->
+<div class="menu-bar">
+
+  <div class="dropdown">
+    <button>📂 CONTENIDO INFORMATIVO</button>
+    <div class="dropdown-content">
+      <a onclick="openMaterial('infografia')">Infografía</a>
+      <a onclick="openMaterial('triptico')">Tríptico</a>
+      <a onclick="openMaterial('folleto')">Folleto</a>
+      <a onclick="openMaterial('volante')">Volante</a>
+    </div>
+  </div>
+
+<div class="dropdown">
+  <button>🧩 JUEGOS</button>
+  <div class="dropdown-content">
+    <a href="https://www.educaplay.com/learning-resources/27378364-crucigrama_drogas_y_sustancias_psicoactivas.html" target="_blank">
+      Crucigrama
+    </a>
+    <a href="https://puzzel.org/es/wordseeker/play?p=-Oj3QNFtNFqFvKxKGQCc" target="_blank">
+      Sopa de letras
+    </a>
+    <a href="https://puzzel.org/es/jigsaw/play?p=-Oj3RvOd2zrxo4vIJhaS" target="_blank">
+      Rompecabezas
+    </a>
+    <a href="https://puzzel.org/es/memory/play?p=-Oj3T7wBQlAPD5YIl0CK" target="_blank">
+      Memorama
+    </a>
+  </div>
+</div>
+
+  <div class="dropdown">
+    <button>🧠 INFORMACIÓN SOBRE DROGAS</button>
+    <div class="dropdown-content">
+      <a onclick="mostrarInfo('t1')">¿Qué son?</a>
+      <a onclick="mostrarInfo('t2')">Causas</a>
+      <a onclick="mostrarInfo('t3')">Efectos</a>
+      <a onclick="mostrarInfo('t4')">Prevención</a>
+      <a onclick="mostrarInfo('t5')">¿Qué puedo hacer?</a>
+    </div>
+  </div>
+
+</div>
+
+<!-- CONTENIDO INFORMATIVO -->
+<div id="infografia" class="material">
+  <h2>Infografía</h2>
+  <img src="infografia.png">
+  <button class="btn-cerrar" onclick="closeMaterial()">Cerrar</button>
+</div>
+
+<div id="triptico" class="material">
+  <h2>Tríptico</h2>
+  <img src="triptico1.png">
+  <img src="triptico2.png">
+  <button class="btn-cerrar" onclick="closeMaterial()">Cerrar</button>
+</div>
+
+<div id="folleto" class="material">
+  <h2>Folleto</h2>
+  <img src="folleto1.png">
+  <img src="folleto2.png">
+  <button class="btn-cerrar" onclick="closeMaterial()">Cerrar</button>
+</div>
+
+<div id="volante" class="material">
+  <h2>Volante</h2>
+  <img src="volante.png">
+  <button class="btn-cerrar" onclick="closeMaterial()">Cerrar</button>
+</div>
+
+<!-- INFO DROGAS -->
+<div id="infoDrogas" class="material">
+  <h2>Información sobre las drogas</h2>
+  <img id="infoImg">
+  <p id="info1" style="text-align:justify; line-height:1.8;"></p>
+  <button class="btn-cerrar" onclick="closeMaterial()">Cerrar</button>
+</div>
+
+<!-- FOOTER -->
+<footer class="footer">
+  <p>&copy; Derechos de autor: Mauricio Díaz Moreno</p>
+  <p>Para un óptimo funcionamiento se recomienda abrir en los siguientes navegadores:</p>
+  <div>
+    <a href="https://google.com"><i class="fab fa-google"></i> Google</a>
+    <a href="https://www.microsoft.com/edge"><i class="fab fa-microsoft"></i> Edge</a>
+    <a href="https://www.google.com/chrome"><i class="fab fa-chrome"></i> Chrome</a>
+    <a href="https://facebook.com/Mauricio Diaz"><i class="fab fa-facebook"></i> Facebook</a>
+    <a href="https://tiktok.com/@__diaz__9"><i class="fab fa-tiktok"></i> TikTok</a>
+    <a href="https://instagram.com/mau_vux"><i class="fab fa-instagram"></i> Instagram</a>
+    <a href="tel:+527122587882"><i class="fa fa-mobile"></i> +52 712 258 7882</a>
+    <a href="https://www.blogger.com"><i class="fab fa-blogger"></i> Blogger</a>
+    <a href="https://wordpress.com"><i class="fab fa-wordpress"></i> WordPress</a>
+  </div>
+</footer>
+
+<script>
+function openMaterial(id){
+  document.querySelectorAll('.material').forEach(e=>e.style.display='none');
+  document.getElementById(id).style.display='block';
+  document.getElementById(id).scrollIntoView({behavior:'smooth'});
+}
+
+function closeMaterial(){
+  document.querySelectorAll('.material').forEach(e=>e.style.display='none');
+}
+
+function mostrarInfo(valor){
+  const datos={
+    t1:{texto:"Las drogas son sustancias que alteran el sistema nervioso central y afectan la conducta, la percepción y la toma de decisiones. Su consumo frecuente puede generar dependencia física y psicológica, dañar la memoria y afectar el desarrollo del cerebro, especialmente en adolescentes.",img:"info1.png"},
+    t2:{texto:"Las causas del consumo incluyen curiosidad, presión social, problemas familiares, estrés y baja autoestima. La falta de información y orientación adecuada aumenta el riesgo durante la adolescencia.",img:"info2.png"},
+    t3:{texto:"Los efectos del consumo pueden ser físicos, emocionales y sociales. Provocan daños a la salud, bajo rendimiento escolar, conflictos familiares y riesgo de adicción.",img:"info3.png"},
+    t4:{texto:"La prevención se basa en la educación, la comunicación familiar, el fortalecimiento de valores y el desarrollo de habilidades para la vida.",img:"info4.png"},
+    t5:{texto:"Puedes decir no, buscar apoyo en tu familia, acudir a orientadores escolares y centros de salud. Pedir ayuda es una decisión responsable.",img:"info5.png"}
+  };
+
+  openMaterial('infoDrogas');
+  info1.innerHTML=datos[valor].texto;
+  infoImg.src=datos[valor].img;
+}
+</script>
+</body>
+</html>
